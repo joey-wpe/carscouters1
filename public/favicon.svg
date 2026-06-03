@@ -1,0 +1,37 @@
+<svg viewBox="0 0 100 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield outline -->
+  <path d="M50 5 L90 20 L90 70 Q90 100 50 115 Q10 100 10 70 L10 20 Z" fill="#000" stroke="#000" stroke-width="3"/>
+
+  <!-- Inner shield -->
+  <path d="M50 12 L82 25 L82 68 Q82 92 50 105 Q18 92 18 68 L18 25 Z" fill="#FEF3C7" stroke="#000" stroke-width="2"/>
+
+  <!-- Center circle -->
+  <circle cx="50" cy="60" r="25" fill="#FFFFFF" stroke="#000" stroke-width="2"/>
+
+  <!-- Simplified car icon -->
+  <g transform="translate(50, 60)">
+    <!-- Body -->
+    <rect x="-12" y="-5" width="24" height="9" rx="1" fill="#000"/>
+    <!-- Roof -->
+    <path d="M -9 -5 L -5 -9 L 5 -9 L 9 -5 Z" fill="#000"/>
+    <!-- Wheels -->
+    <circle cx="-7" cy="5" r="3" fill="#000"/>
+    <circle cx="7" cy="5" r="3" fill="#000"/>
+  </g>
+
+  <!-- Top text: CAR SCOUTERS (curved) -->
+  <path id="topCurve" d="M 25 40 A 30 30 0 0 1 75 40" fill="none"/>
+  <text font-family="Arial Black, sans-serif" font-size="8" font-weight="900" fill="#000" letter-spacing="0.5">
+    <textPath href="#topCurve" startOffset="50%" text-anchor="middle">
+      CAR SCOUTERS
+    </textPath>
+  </text>
+
+  <!-- Bottom text: RESEARCH & RELIABILITY (curved) -->
+  <path id="bottomCurve" d="M 25 82 A 30 30 0 0 0 75 82" fill="none"/>
+  <text font-family="Arial, sans-serif" font-size="5.5" font-weight="700" fill="#000" letter-spacing="0.3">
+    <textPath href="#bottomCurve" startOffset="50%" text-anchor="middle">
+      RESEARCH &amp; RELIABILITY
+    </textPath>
+  </text>
+</svg>

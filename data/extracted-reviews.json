@@ -1,0 +1,996 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-12T13:41:09.518Z",
+    "total_reviews_processed": 1120,
+    "successful_reviews_used": 100,
+    "extraction_results": {
+      "total_processed": 100,
+      "successful": 0,
+      "skipped": 40,
+      "parse_errors": 33,
+      "api_errors": 27,
+      "success_rate": "0.0"
+    },
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 100
+    }
+  },
+  "extractions": [
+    {
+      "url": "https://electrek.co/2013/10/23/maxim-reviews-the-tesla-model-s/",
+      "vehicle_slug": "tesla-models-2012",
+      "outlet": "electrek",
+      "title": "Maxim reviews the Tesla Model S (Autoguide too)",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"neutral\",\n  \"sentiment_score\": 0.0,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [],\n  \"key_strengths\": [],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"maybe\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://driving.ca/reviews/2026-ford-f-150-lariat-hybrid-review-towing-trailer",
+      "vehicle_slug": "ford-f150-2021-2.7t",
+      "outlet": "drivingCa",
+      "title": "Towing Test: 2026 Ford F-150 Lariat Hybrid | Reviews",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.6,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\n    \"430 horsepower and 578 lb-ft of torque\",\n    \"picks up scoot in a jiffy\"\n  ],\n  \"comfort_mentions\": [\n    \"Pro Access Tailgate allows a centre section to swing out like a regular door\",\n    \"multiple household outlets in the bed wall\"\n  ],\n  \"value_mentions\": [\n    \"six figures\",\n    \"Tow/Haul package ($1,175) and the Max Tow 3.73-ratio rear-end gears ($550)\"\n  ],\n  \"key_strengths\": [\n    \"innovative towing tools\",\n    \"hybrid powertrain\",\n    \"Pro Trailer Backup Assist\"\n  ],\n  \"key_weaknesses\": [\n    \"not as smooth as Toyota Tundra Hybrid\",\n    \"motorized gear selector sounds convoluted\",\n    \"cabin not at par with Ram\"\n  ],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2013/10/28/ars-technica-reviews-the-tesla-model-s-soul-check-converts-yep/",
+      "vehicle_slug": "kia-soul-2010",
+      "outlet": "electrek",
+      "title": "Ars Technica reviews the Tesla Model S: Soul? Check. Converts? Yep.",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.9,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"gut-rearranging torque\", \"incredibly powerful\"],\n  \"comfort_mentions\": [\"enormous touchscreen\", \"slide-out door handles\"],\n  \"value_mentions\": [\"best electric car money can buy\"],\n  \"key_strengths\": [\"performance\", \"technology features\", \"overall driving experience\"],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2013/11/08/top-gear-usa-takes-on-electric-cars-fiat-500e-ford-focus-e-and-nissan-leaf-winner-gets-to-test-tesla-video/",
+      "vehicle_slug": "ford-focus-2012-2.0",
+      "outlet": "electrek",
+      "title": "Top Gear USA takes on electric cars: Fiat 500E, Ford Focus E and Nissan Leaf. Winner gets to test Tesla [Video]",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"neutral\",\n  \"sentiment_score\": 0.2,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"electric dragsters smoked a Camaro ZL1\", \"Tesla Model S beat a $100K Mercedes\"],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [\"$100K Mercedes\"],\n  \"key_strengths\": [\"performance\", \"electric capabilities\", \"drag test wins\"],\n  \"key_weaknesses\": [\"silly tests\", \"not a good representation of the car-buying public\", \"no serious evaluation\"],\n  \"recommendation\": \"maybe\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2014/02/26/new-york-legislature-is-again-pandering-to-car-dealer-association-aiming-to-drive-tesla-out-of-the-state/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "New York Legislature is again pandering to Car Dealer Association, aiming to drive Tesla out of the state",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2014/03/12/nj-fails-the-corrupt-government-test-ohio-is-next-how-corrupt-is-your-state-on-a-scale-of-1-to-banning-tesla/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "NJ fails the corrupt government test, Ohio is next. How corrupt is your state on a scale of 1 to ‘Banning Tesla’?",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2014/03/27/car-and-driver-the-chevy-spark-ev-cleans-ev-house-against-nissan-leaf-ford-focus-and-other-mid-market-offerings/",
+      "vehicle_slug": "ford-focus-2012-2.0",
+      "outlet": "electrek",
+      "title": "Car and Driver: The Chevy Spark EV cleans EV house against Nissan Leaf, Ford Focus and other mid-market offerings",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"more torque than a Ferrari\", \"can be fast charged in 20 minutes\"],\n  \"comfort_mentions\": [\"isn't at all roomy\"],\n  \"value_mentions\": [\"sub-$20,000 price tag\", \"can be shipped for under $1000\"],\n  \"key_strengths\": [\"best small to mid-tier EV\", \"excellent EPA ratings\", \"fast charging\"],\n  \"key_weaknesses\": [\"limited availability\", \"unappealing look\", \"lack of roominess\"],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2014/07/22/quant-e-sportlimousine-with-nanoflowcell-drive-concept-wows-ev-enthusiasts-but-is-it-realistic/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "QUANT e-Sportlimousine with nanoFLOWCELL drive concept wows EV enthusiasts but is it realistic?",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2015/04/04/wsjs-p85d-review-only-gearheads-who-dont-think-the-model-s-is-the-best-in-the-world-havent-driven-one/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "WSJ’s P85D Review: “only Gearheads who don’t think the Model S is the best in the world haven’t driven one”",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2014/12/17/usb-mouse-and-floppy-drives-work-on-tesla-model-s-usb-ports/",
+      "vehicle_slug": "tesla-models-2012",
+      "outlet": "electrek",
+      "title": "USB Mouse and Floppy drives work on Tesla Model S USB ports",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [],\n  \"comfort_mentions\": [\"center stack computer\"],\n  \"value_mentions\": [],\n  \"key_strengths\": [\"advanced technology\", \"computer-like functionality\", \"unique features\"],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2015/08/10/bmw-is-testing-a-potential-solution-to-the-significant-electricity-demand-evs-are-expected-to-create/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "BMW is testing a potential solution to the significant electricity demand EVs are expected to create",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2016/03/12/after-some-quality-issues-tesla-ceo-elon-musk-is-personally-testing-model-x-as-it-come-off-the-line/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "After some quality issues, Tesla CEO Elon Musk is personally testing Model X as it come off the line",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2016/04/05/amusing-tesla-model-x-review/",
+      "vehicle_slug": "tesla-modelx-2016",
+      "outlet": "electrek",
+      "title": "Amusing Tesla Model X review",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.5,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [],\n  \"key_strengths\": [],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"maybe\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2016/04/28/dubai-driverless-tesla-model-s-concept-video/",
+      "vehicle_slug": "tesla-models-2012",
+      "outlet": "electrek",
+      "title": "Dubai showcases a new driverless Tesla Model S concept [Video]",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [\"annual savings and economic returns of 22 billion dirhams ($6 billion USD)\"],\n  \"key_strengths\": [\"autonomous driving technology\", \"innovative concept\", \"potential economic benefits\"],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2016/05/18/take-a-drive-bill-gates-tesla-model-x/",
+      "vehicle_slug": "tesla-modelx-2016",
+      "outlet": "electrek",
+      "title": "Take a drive with Bill Gates in a Tesla Model X",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [],\n  \"comfort_mentions\": [\"panoramic windshield\"],\n  \"value_mentions\": [],\n  \"key_strengths\": [\"cool features\", \"panoramic windshield\", \"360 interactive video capability\"],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2016/04/28/ford-focus-electric-review-an-impressive-ev-in-need-of-a-refresh/",
+      "vehicle_slug": "ford-focus-2012-2.0",
+      "outlet": "electrek",
+      "title": "Ford Focus Electric review: an impressive EV in need of a refresh",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [\n    \"No maintenance\",\n    \"Reliable charging\"\n  ],\n  \"performance_mentions\": [\n    \"Quick acceleration\",\n    \"Torque steer when flooring it\",\n    \"Capped top speed\"\n  ],\n  \"comfort_mentions\": [\n    \"Comfortable\",\n    \"Good suspension\",\n    \"Quiet driving\"\n  ],\n  \"value_mentions\": [\n    \"Lease deal: $199/mo with 0 down\",\n    \"Good value compared to other electric cars\"\n  ],\n  \"key_strengths\": [\n    \"Comfortable and quiet driving\",\n    \"Good performance and handling\",\n    \"Attractive styling\"\n  ],\n  \"key_weaknesses\": [\n    \"Limited range\",\n    \"Capped top speed\",\n    \"Torque steer\"\n  ],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2016/07/11/chevy-bolt-ev-lyft-drivers-california/",
+      "vehicle_slug": "ferrari-california",
+      "outlet": "electrek",
+      "title": "Chevy Bolt EV to be available to Lyft drivers in San Francisco later this year [Updated]",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "ferrari-california"
+    },
+    {
+      "url": "https://electrek.co/2016/06/22/faraday-future-to-start-testing-self-driving-cars-in-california/",
+      "vehicle_slug": "ferrari-california",
+      "outlet": "electrek",
+      "title": "Faraday Future to start testing self-driving cars in California",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"neutral\",\n  \"sentiment_score\": 0.0,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [],\n  \"key_strengths\": [],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"no\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2016/08/04/faraday-future-test-mule-spotted-lincoln-mkz/",
+      "vehicle_slug": "lincoln-mkz-cd4",
+      "outlet": "electrek",
+      "title": "Faraday Future test mule, likely for autonomous driving, spotted under a Lincoln MKZ [Update]",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11273, Requested 846. Please try again in 595ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2016/08/07/all-electric-porsche-cayenne-coupe-test-mule/",
+      "vehicle_slug": "porsche-cayenne-958",
+      "outlet": "electrek",
+      "title": "All-electric Porsche Cayenne Coupe prototype spotted on test track",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"neutral\",\n  \"sentiment_score\": 0.5,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"electric powertrains\", \"regenerative braking\"],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [],\n  \"key_strengths\": [\"electric powertrain\", \"potential performance\", \"synergy with Audi's program\"],\n  \"key_weaknesses\": [\"not yet approved for production\"],\n  \"recommendation\": \"maybe\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2016/10/06/spacex-hyperloop-test-track-is-up-hawthorne/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "SpaceX’s 1-mile Hyperloop test track is now up along its HQ and Tesla’s Design Studio",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2016/11/10/new-mod-lets-you-drive-a-tesla-model-x-in-gta-v-video/",
+      "vehicle_slug": "tesla-modelx-2016",
+      "outlet": "electrek",
+      "title": "New mod lets you drive a Tesla Model X in GTA V [Video]",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"neutral\",\n  \"sentiment_score\": 0.0,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [],\n  \"key_strengths\": [],\n  \"key_weaknesses\": [\"Falcon Wing doors are not functional\"],\n  \"recommendation\": \"no\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2017/01/31/nikola-tesla-test-drives-tesla-model-s-fan-made-commercial/",
+      "vehicle_slug": "tesla-models-2012",
+      "outlet": "electrek",
+      "title": "Nikola Tesla test drives a Tesla Model S in latest fan-made commercial",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"neutral\",\n  \"sentiment_score\": 0.5,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [],\n  \"key_strengths\": [\n    \"Innovative fan base\",\n    \"Unique marketing approach\",\n    \"Increasing electric vehicle awareness\"\n  ],\n  \"key_weaknesses\": [\n    \"Lack of traditional advertising\",\n    \"Limited production capacity\",\n    \"No direct company involvement in fan-made commercials\"\n  ],\n  \"recommendation\": \"maybe\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2017/02/06/tesla-testing-self-driving-car-prototypes-outside-california/",
+      "vehicle_slug": "ferrari-california",
+      "outlet": "electrek",
+      "title": "Tesla hints at testing self-driving car prototypes outside of California",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11295, Requested 1129. Please try again in 2.12s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2017/02/27/review-2017-prius-prime/",
+      "vehicle_slug": "toyota-prius-2016",
+      "outlet": "electrek",
+      "title": "The Electrek Review: 2017 Prius Prime – This is not the EV you’re looking for",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 10837, Requested 2067. Please try again in 4.52s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2017/03/04/top-ev-news-prius-prime-review-model-3-panasonic-solar-roof-batteries/",
+      "vehicle_slug": "toyota-prius-2016",
+      "outlet": "electrek",
+      "title": "This week’s top stories: Our 2017 Prius Prime review, Model 3, Panasonic’s solar roof for cars, battery & charging station news & more",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"neutral\",\n  \"sentiment_score\": 0.0,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [],\n  \"key_strengths\": [],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"no\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2017/01/27/the-electrek-review-2017-chevy-bolt-ev-is-the-first-plug-in-for-everyone/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "The Electrek Review: 2017 Chevy Bolt EV is the first Plug-in for everyone",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2017/11/03/92-year-old-drives-tesla-model-x-soviet-era-cars/",
+      "vehicle_slug": "tesla-modelx-2016",
+      "outlet": "electrek",
+      "title": "92-year-old driver experiences Tesla Model X and Autopilot after 60 years of driving Soviet-era cars",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"impressive instant torque\"],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [],\n  \"key_strengths\": [\"advanced technology\", \"futuristic design\", \"impressive performance\"],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2016/04/17/review-aerovironment-turbocord-dual-120240v-level-12-charger-is-a-perfect-ev-companion/",
+      "vehicle_slug": "dodge-charger-ld-facelift",
+      "outlet": "electrek",
+      "title": "Review: AeroVironment TurboCord Dual 120/240V Level 1/2 charger is a perfect EV companion",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11400, Requested 1342. Please try again in 3.71s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2018/02/16/new-nissan-leaf-spotted-testing-alongside-nismo-note-e-power/",
+      "vehicle_slug": "nissan-leaf-2018",
+      "outlet": "electrek",
+      "title": "New Nissan Leaf spotted testing alongside Nismo Note e-Power",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11209, Requested 906. Please try again in 575ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2018/02/28/first-tesla-model-3-dual-motor-all-wheel-drive-spotted/",
+      "vehicle_slug": "tesla-model3-2018",
+      "outlet": "electrek",
+      "title": "First Tesla Model 3 dual motor all-wheel-drive spotted in the wild",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"dual motor powertrain\", \"all-wheel-drive\"],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [\"price of the option\", \"more than $3,500\", \"less than $5,000\"],\n  \"key_strengths\": [\"dual motor powertrain\", \"all-wheel-drive capability\", \"production ramp-up\"],\n  \"key_weaknesses\": [\"production delays\", \"limited options available\"],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2018/03/22/nissan-leaf-fastest-selling-electric-vehicle-in-europe/",
+      "vehicle_slug": "nissan-leaf-2018",
+      "outlet": "electrek",
+      "title": "Nissan says the new Leaf is ‘the fastest selling electric vehicle in Europe’",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11798, Requested 1040. Please try again in 4.189999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2018/03/23/5-electric-cars-winter-test-hyundai-ioniq-electric-bmw-i3-vw-e-golf-nissan-leaf-chevy-bolt-ev/",
+      "vehicle_slug": "nissan-leaf-2018",
+      "outlet": "electrek",
+      "title": "5 electric cars get thoroughly winter tested in Norway, Hyundai Ioniq Electric comes out on top",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "nissan-leaf-2018"
+    },
+    {
+      "url": "https://electrek.co/2018/06/14/jaguar-i-pace-review-the-240-mile-luxury-sport-utility-is-everything/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Jaguar I-PACE Review: The 240+ mile luxury/sport/utility is everything…",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2018/08/27/electrek-review-the-cero-one-is-part-electric-cargo-bicycle-part-suv/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Electrek review: the CERO One is part electric cargo bicycle, part SUV",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2018/10/24/tesla-tsla-q3-2018-earnings-results-preview/",
+      "vehicle_slug": "audi-q3-8u",
+      "outlet": "electrek",
+      "title": "Tesla (TSLA) is about to release its third quarter 2018 results – here’s what to expect",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "audi-q3-8u"
+    },
+    {
+      "url": "https://electrek.co/2018/10/24/review-nomad-wireless-charger-tesla-model-3-video/",
+      "vehicle_slug": "dodge-charger-ld-facelift",
+      "outlet": "electrek",
+      "title": "Hands-on: Nomad Wireless Charger for Tesla Model 3 [Video]",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 10358, Requested 1864. Please try again in 1.109999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2018/11/07/tesla-autopilot-elon-musk-testing-cutting-edge-version-model-s/",
+      "vehicle_slug": "ford-edge-2015-2.0t",
+      "outlet": "electrek",
+      "title": "Tesla CEO Elon Musk is testing cutting-edge version of Autopilot in his own Model S, report says",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"neutral\",\n  \"sentiment_score\": 0.2,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"aggressive Autopilot mode\"],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [\"free Enhanced Autopilot and Full Self-Driving Capability package upgrades\", \"premium interior packages\"],\n  \"key_strengths\": [\"cutting-edge Autopilot technology\", \"continuous software updates\", \"employee testing program\"],\n  \"key_weaknesses\": [\"delayed updates for customers\", \"new tier of owners for early access\", \"no specific vehicle review\"],\n  \"recommendation\": \"no\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2018/12/05/electrek-review-swagtrons-18-mph-electric-scooter-is-high-value-and-low-cost-at-270/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Electrek review: Swagtron’s 18 mph electric scooter is high value and low cost at $270",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2019/01/20/jaguar-i-pace-review/",
+      "vehicle_slug": "jaguar-ipace",
+      "outlet": "electrek",
+      "title": "Electrek Review Jaguar I-PACE: a stunning electric vehicle with some issues",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 10683, Requested 2234. Please try again in 4.585s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2019/02/21/tesla-efficiency-range-test-audi-e-tron-jaguar-i-pace/",
+      "vehicle_slug": "audi-etron-ge",
+      "outlet": "electrek",
+      "title": "Tesla’s incredible efficiency lead is becoming clear with range test against Audi e-tron and Jaguar I-Pace",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"neutral\",\n  \"sentiment_score\": 0.2,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"efficiency lead\", \"higher consumption\"],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [\"carrying around 15% more battery than you are ever going to use\"],\n  \"key_strengths\": [\"Tesla's efficiency lead\", \"impressive charge rate\", \"lower average state-of-charge for battery longevity\"],\n  \"key_weaknesses\": [\"Audi e-tron's lower efficiency\", \"Jaguar I-Pace's higher consumption\", \"e-tron's battery buffer reducing efficiency\"],\n  \"recommendation\": \"no\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2019/02/27/rivian-undercover-f-150-electric-pickup-truck-test-mules/",
+      "vehicle_slug": "ford-f150-2015",
+      "outlet": "electrek",
+      "title": "Rivian has several undercover F-150 electric pickup trucks driving around as test mules",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "ford-f150-2015"
+    },
+    {
+      "url": "https://electrek.co/2019/02/28/jeda-wireless-pad-review-tesla-model-3/",
+      "vehicle_slug": "tesla-model3-2018",
+      "outlet": "electrek",
+      "title": "Jeda Wireless Pad for Tesla Model 3 review – wireless charging with thoughtful features [Video]",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 10985, Requested 1848. Please try again in 4.165s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2019/03/26/review-genze-200-series-electric-bicycle-is-a-well-built-and-fun-commuter-bike/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Review: GenZe 200 series electric bicycle is a well built and fun commuter bike",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2019/05/22/audi-e-tron-electric-suv-safety-rating-crash-test-video/",
+      "vehicle_slug": "audi-etron-ge",
+      "outlet": "electrek",
+      "title": "Audi e-tron electric SUV gets 5-star safety rating, watch crash test video",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [],\n  \"key_strengths\": [\n    \"5-star safety rating\",\n    \"good protection of adult occupants\",\n    \"effective autonomous emergency braking system\"\n  ],\n  \"key_weaknesses\": [\n    \"weak protection for the chest in side pole test\"\n  ],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2019/05/28/tesla-ev-efficiency-test-kona-ev-audi-e-tron/",
+      "vehicle_slug": "audi-etron-ge",
+      "outlet": "electrek",
+      "title": "Tesla dominates EV efficiency at high speed, shows extensive test against Kona EV and Audi e-tron",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11211, Requested 1045. Please try again in 1.28s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2019/06/17/review-backfire-ranger-x1-electric-all-terrain-skateboard/",
+      "vehicle_slug": "bmw-x1-f48",
+      "outlet": "electrek",
+      "title": "Review: Backfire Ranger X1 electric all-terrain skateboard is a blast to ride!",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "bmw-x1-f48"
+    },
+    {
+      "url": "https://electrek.co/2019/06/05/porsche-taycan-911-drive-production/",
+      "vehicle_slug": "porsche-911-991",
+      "outlet": "electrek",
+      "title": "Porsche Taycan will drive like a 911, fewer than 10,000 units this year, says CEO",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\n    \"drive like the 911\",\n    \"maintain continuous higher power output for long periods\",\n    \"five times faster than a combustion engine\"\n  ],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [\n    \"annual production will exceed 20,000 units\"\n  ],\n  \"key_strengths\": [\n    \"driving dynamics\",\n    \"electric powertrain advantages\",\n    \"chassis know-how\"\n  ],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2019/07/23/tesla-tsla-is-q2-earnings-preview/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Tesla (TSLA) is about to release its Q2 earnings — here’s what to expect",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2019/07/24/cruise-fast-charger-delay-driverless/",
+      "vehicle_slug": "dodge-charger-ld-facelift",
+      "outlet": "electrek",
+      "title": "GM’s Cruise to build largest fast charger station in US, delays driverless taxi service launch",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11255, Requested 1013. Please try again in 1.34s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2019/09/09/exway-x1-pro-electric-skateboard-review/",
+      "vehicle_slug": "bmw-x1-f48",
+      "outlet": "electrek",
+      "title": "Exway X1 Pro electric skateboard review: A fast, fun and powerful esk8!",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "bmw-x1-f48"
+    },
+    {
+      "url": "https://electrek.co/2019/08/16/mazda-electric-car-spotted-testing-cx-5/",
+      "vehicle_slug": "mazda-cx5-2017",
+      "outlet": "electrek",
+      "title": "Mazda’s first electric car spotted testing, looks like a CX-5",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"neutral\",\n  \"sentiment_score\": 0.2,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"sounded like an electric car\"],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [\"Depending on the price and specs\"],\n  \"key_strengths\": [\"Mazda's designs\", \"form factor between CX-5 and CX-3\", \"electric vehicle technology\"],\n  \"key_weaknesses\": [\"lagging behind in electric vehicles\", \"being too conservative\", \"wasting time and money on hydrogen fuel cells\"],\n  \"recommendation\": \"maybe\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2019/10/08/tesla-model-x-mercedes-benz-eqc-audi-e-tron-camper-trailer-towing-test/",
+      "vehicle_slug": "audi-etron-ge",
+      "outlet": "electrek",
+      "title": "Tesla Model X beats Mercedes-Benz EQC and Audi e-tron in camper trailer towing test",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11116, Requested 1015. Please try again in 655ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2019/10/16/ford-mustang-inspired-electric-car-testing-video/",
+      "vehicle_slug": "ford-mustang-s550",
+      "outlet": "electrek",
+      "title": "Ford shows Mustang-inspired electric car in testing video",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"neutral\",\n  \"sentiment_score\": 0.5,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [],\n  \"key_strengths\": [\n    \"First all-electric car built from the ground up\",\n    \"Mustang-inspired design\",\n    \"Targeted range of 300 miles\"\n  ],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"maybe\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2019/10/16/porsche-taycan-beats-tesla-model-s-drag-race-handling-comparison-test/",
+      "vehicle_slug": "tesla-models-2012",
+      "outlet": "electrek",
+      "title": "Porsche Taycan beats Tesla Model S in drag race and handling comparison test with caveats",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11347, Requested 982. Please try again in 1.645s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2019/10/23/tesla-tsla-q3-earnings-preview/",
+      "vehicle_slug": "audi-q3-f3",
+      "outlet": "electrek",
+      "title": "Tesla (TSLA) is about to release its Q3 earnings — here’s what to expect",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "audi-q3-f3"
+    },
+    {
+      "url": "https://electrek.co/2019/11/11/review-backfire-ranger-x2-all-terrain-electric-skateboard/",
+      "vehicle_slug": "ford-ranger-2019-2.3t",
+      "outlet": "electrek",
+      "title": "Review: Backfire Ranger X2 all terrain electric skateboard – a thrill on wheels",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 10825, Requested 1508. Please try again in 1.665s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2019/11/26/right-hand-drive-spec-ford-mustang-mach-e-spotted-in-michigan/",
+      "vehicle_slug": "ford-mustang-s550",
+      "outlet": "electrek",
+      "title": "Right-hand-drive Ford Mustang Mach E spotted in the wild in Michigan",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"good mix of specs and style\", \"Mustang style and performance\"],\n  \"comfort_mentions\": [\"more practical package\"],\n  \"value_mentions\": [\"competitive price\"],\n  \"key_strengths\": [\"style\", \"performance\", \"practicality\"],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2019/11/27/review-jeda-usb-hub-a-must-have-accessory-for-the-tesla-model-3-video/",
+      "vehicle_slug": "tesla-model3-2018",
+      "outlet": "electrek",
+      "title": "Review: Jeda USB Hub – a must-have accessory for the Tesla Model 3 [Video]",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11323, Requested 1850. Please try again in 5.865s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2019/12/05/porsche-testing-4-motor-electric-suv-drivetrain-next-macan/",
+      "vehicle_slug": "porsche-macan-2015",
+      "outlet": "electrek",
+      "title": "Porsche testing 4-motor electric SUV drivetrain — the next Macan?",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11173, Requested 1494. Please try again in 3.335s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2019/12/11/ford-dealership-mustang-mach-e-test-tesla-ev-misinformation/",
+      "vehicle_slug": "ford-mustang-s550",
+      "outlet": "electrek",
+      "title": "Ford Dealership Mustang Mach E test shows they are not ready, full of Tesla and EV misinformation",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"negative\",\n  \"sentiment_score\": -0.7,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [\"Tesla vehicles are better but also more expensive at $100,000, even though they start at $40,000\"],\n  \"key_strengths\": [],\n  \"key_weaknesses\": [\"Ford dealerships are not ready to sell the Mustang Mach E\", \"Dealerships have a problem with electric vehicle misinformation\", \"Lack of information and uninterested sales reps\"],\n  \"recommendation\": \"no\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2019/12/12/review-swagtrons-699-eb7-plus-electric-bike-is-ready-for-the-urban-jungle/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Review: Swagtron’s $699 EB7 Plus electric bike is ready for the urban jungle",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2019/12/19/electrek-review-trb1-am-is-a-big-softie-on-the-trails/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Electrek review: TRB1 AM is a big softie on the trails",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2019/12/02/review-gocycle-gx/",
+      "vehicle_slug": "lexus-gx-j150",
+      "outlet": "electrek",
+      "title": "Ground-up design meets spacey looks: GoCycle GX review",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-gx-j150"
+    },
+    {
+      "url": "https://electrek.co/2020/01/29/first-drive-taycan-is-the-best-porsche-ever-and-yet-just-the-beginning/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "First Drive: Taycan is the best Porsche ever and yet just the beginning",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2020/01/28/review-teeny-weeny-carbon-fiber-e-bike-is-a-last-mile-dream/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Review: Teeny-weeny carbon fiber e-bike is a last-mile dream",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2020/02/06/tesla-model-3-vs-porsche-taycan-charging-speed-tested-by-german-publication/",
+      "vehicle_slug": "porsche-taycan-2020",
+      "outlet": "electrek",
+      "title": "Tesla Model 3 vs. Porsche Taycan charging speed tested by German publication",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11161, Requested 2005. Please try again in 5.83s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2020/02/06/nissan-leaf-completes-230-mile-driverless-trip-in-uk/",
+      "vehicle_slug": "nissan-leaf-2018",
+      "outlet": "electrek",
+      "title": "Nissan Leaf completes 230-mile driverless trip in UK",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [\"able to handle roads with little to no markings\", \"managed to navigate complicated roadway structures\"],\n  \"performance_mentions\": [\"completed a difficult 230-mile journey autonomously\", \"equipped with advanced sensors\"],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [],\n  \"key_strengths\": [\"autonomous driving capabilities\", \"advanced sensor suite\", \"ability to handle complex roadways\"],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2020/02/11/m2s-all-terrain-m600-fs-review-full-suspension-e-bike/",
+      "vehicle_slug": "gmc-terrain-2018",
+      "outlet": "electrek",
+      "title": "M2S All Terrain M600 FS review: Full suspension e-bike that’s a torque glutton",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 10621, Requested 2208. Please try again in 4.144999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2020/02/12/unagi-electric-scooter-review-is-it-weird-that-i-find-this-scooter-so-sexy/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Unagi electric scooter review: Is it weird that I find this scooter so sexy?",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2019/12/03/porsche-rents-tesla-model-3-test-autopilot-impressed/",
+      "vehicle_slug": "tesla-model3-2018",
+      "outlet": "electrek",
+      "title": "Porsche rents Tesla Model 3 to test out latest Autopilot, comes out impressed",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11179, Requested 2076. Please try again in 6.275s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2020/02/13/us-army-testing-all-terrain-electric-scooter-ezraider-dsraider/",
+      "vehicle_slug": "gmc-terrain-2018",
+      "outlet": "electrek",
+      "title": "US Army testing all terrain electric scooter for tactical use",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [\"fewer parts to break or require maintenance\"],\n  \"performance_mentions\": [\"can conquer some serious terrain\", \"operate much quieter than gas-powered ATVs\"],\n  \"comfort_mentions\": [\"unique experience unlike that of traditional Segway or e-bike tours\"],\n  \"value_mentions\": [],\n  \"key_strengths\": [\"stability\", \"quiet operation\", \"versatility\"],\n  \"key_weaknesses\": [\"limited use case\", \"not suitable for high speeds or long distances\"],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2020/03/17/tesla-updates-employees-coronavirus-no-co-pilot-test-drives/",
+      "vehicle_slug": "honda-pilot-2016-3.5",
+      "outlet": "electrek",
+      "title": "Tesla updates employees on coronavirus, no plans on closing stores, offers no co-pilot test drives, and more",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11480, Requested 2056. Please try again in 7.68s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2020/03/12/ford-mustang-mach-e-winter-testing-footage-ev-market/",
+      "vehicle_slug": "ford-mustang-s550",
+      "outlet": "electrek",
+      "title": "Ford releases Mustang Mach-E winter testing footage, says EV is expanding its market",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [\"all-wheel-drive system is designed to help instill driver confidence in all conditions\"],\n  \"performance_mentions\": [\"Mach-E’s available all-wheel drive is designed to help instill driver confidence in all conditions\", \"ensure the performance expected from Mustang — even in the snow\"],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [\"Mustang Mach-E starts at $43,895\", \"available $7,500 federal tax incentive\"],\n  \"key_strengths\": [\"all-wheel-drive capability\", \"performance in low-traction conditions\", \"attractive pricing\"],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2020/03/25/review-m2s-all-terrain-r750-sweet-spot-sweet-price/",
+      "vehicle_slug": "gmc-terrain-2018",
+      "outlet": "electrek",
+      "title": "Review: M2S All Terrain R750 — sweet spot, sweet price",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 10972, Requested 1702. Please try again in 3.369999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2020/04/06/hyundais-latest-ev-concept-is-a-visual-mash-up-of-model-3-porsche-911-and-mercedes-eqs/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Hyundai’s latest EV concept is a visual mash-up of Model 3, Porsche 911, and Mercedes EQS",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2020/04/21/hey-ev-drivers-trump-is-getting-ready-to-bail-out-big-oil/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Hey EV drivers: Trump is getting ready to bail out big oil",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2020/04/27/exclusive-ford-plans-contactless-test-drives-of-electric-mustang-mach-e/",
+      "vehicle_slug": "ford-mustang-s550",
+      "outlet": "electrek",
+      "title": "Exclusive: Ford plans contactless test drives of electric Mustang Mach-E",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.7,\n  \"reliability_mentions\": [\"Ford's 2,100 EV-certified dealers and service departments\", \"onsite experts knowledgeable about EVs\"],\n  \"performance_mentions\": [\"test drive\"],\n  \"comfort_mentions\": [\"sit in the vehicle and test drive it\"],\n  \"value_mentions\": [\"$500 deposit\"],\n  \"key_strengths\": [\"vast network of 2,100 EV-certified dealerships\", \"test drives will be critical for a successful launch\", \"EV expert at all dealerships\"],\n  \"key_weaknesses\": [\"potential delay in Mach-E deliveries\", \"track record of not having onsite experts knowledgeable about EVs\", \"supply chain disruptions\"],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2020/06/18/ford-announces-hands-free-mode-with-driver-facing-camera-for-mustang-mach-e/",
+      "vehicle_slug": "ford-mustang-s550",
+      "outlet": "electrek",
+      "title": "Ford announces ‘Hands-Free’ mode with driver-facing camera for Mustang Mach-E",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11396, Requested 1116. Please try again in 2.56s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2020/07/28/the-carbon-fiber-gogoro-eeyo-1-belt-drive-e-bike-is-now-available-in-the-us/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "The carbon fiber Gogoro Eeyo 1 belt-drive e-bike is now available in the US",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2020/09/01/evolv-tour-2-0-review-this-sci-fi-lookin-electric-scooter-is-fast-and-portable/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "EVOLV Tour 2.0 review: This sci-fi lookin’ electric scooter is fast and portable",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2020/09/18/lucid-beats-tesla-model-s-plaid-prototype-on-racetrack-with-its-own-tri-motor-air-test-vehicle/",
+      "vehicle_slug": "tesla-models-2012",
+      "outlet": "electrek",
+      "title": "Lucid beats Tesla Model S Plaid prototype on racetrack with its own tri-motor Air test vehicle",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"beat Tesla Model S Plaid prototype's Laguna Seca racetrack record\", \"over 1,200 hp\", \"completed a lap in 1:33\"],\n  \"comfort_mentions\": [],\n  \"value_mentions\": [],\n  \"key_strengths\": [\"impressive performance\", \"high power output\", \"competitive with Tesla\"],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2020/10/01/review-2020-gocycle-gx-is-an-awesome-e-bike/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Review: The new 2020 GoCycle GX is an awesome e-bike (if you’ve got the cash)",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2020/10/06/fwheel-a5-electric-bike-review/",
+      "vehicle_slug": "audi-a5-b9",
+      "outlet": "electrek",
+      "title": "Coming to America: Testing a typical Asian electric bike for a US audience",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "audi-a5-b9"
+    },
+    {
+      "url": "https://electrek.co/2020/10/09/this-belt-driven-four-wheeled-awd-bike-car-is-solar-powered-and-in-production/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "This belt-driven, four-wheeled AWD bike/car is solar-powered — and in production",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2020/10/15/energica-maker-of-150-mph-electric-motorcycles-is-now-testing-50-125cc-level-e-bikes/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "Energica, maker of 150 MPH electric motorcycles, is now testing 50-125cc level e-bikes",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2020/10/18/80v-greenworks-vs-ego-56v-high-power-electric-leaf-blower-shootout-review/",
+      "vehicle_slug": "nissan-leaf-2018",
+      "outlet": "electrek",
+      "title": "80V Greenworks vs. EGO 56V: High power electric leaf blower shootout (review)",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 10252, Requested 1997. Please try again in 1.245s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2020/10/20/tesla-tsla-q3-2020-earnings-preview-expectations/",
+      "vehicle_slug": "audi-q3-f3",
+      "outlet": "electrek",
+      "title": "Tesla (TSLA) Q3 2020 earnings preview: Expectations are high",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "audi-q3-f3"
+    },
+    {
+      "url": "https://electrek.co/2020/10/22/review-hero-s8-electric-scooters-fat-tires-full-suspension/",
+      "vehicle_slug": "audi-s8-d5",
+      "outlet": "electrek",
+      "title": "Review: 30 MPH Hero S8 electric scooter’s fat tires and full suspension love going off-road!",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "audi-s8-d5"
+    },
+    {
+      "url": "https://electrek.co/2020/10/29/audi-e-tron-sportback-first-drive-tesla-model-x/",
+      "vehicle_slug": "audi-etron-ge",
+      "outlet": "electrek",
+      "title": "Audi E-Tron Sportback first drive — can it compete with Tesla’s Model X?",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"neutral\",\n  \"sentiment_score\": 0.2,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"fast charge at 150kW\"],\n  \"comfort_mentions\": [\"premium carmaker\", \"fit and finish of this E-Tron is first class\", \"capacious storage\"],\n  \"value_mentions\": [\"expensive EV\", \"similar amount to receive less efficiency and less range in return\", \"at this price point\"],\n  \"key_strengths\": [\"aesthetics\", \"premium feel\", \"features like matrix-LED headlights\"],\n  \"key_weaknesses\": [\"expensive\", \"less efficient than Tesla Model X\", \"awkward charging point positioning\"],\n  \"recommendation\": \"no\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2020/11/12/mg5-first-drive-is-this-the-station-wagon-youve-been-waiting-for/",
+      "vehicle_slug": "lexus-is-xe30",
+      "outlet": "electrek",
+      "title": "MG5 First Drive — Is this the ‘station wagon’ you’ve been waiting for?",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30"
+    },
+    {
+      "url": "https://electrek.co/2020/12/04/super-monarch-crown-awd-1500-biggest-baddest-electric-bike-review/",
+      "vehicle_slug": "ram-1500-dt",
+      "outlet": "electrek",
+      "title": "The biggest and baddest e-bike? We review the Super Monarch Crown AWD 1500",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 10286, Requested 2293. Please try again in 2.895s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2020/12/24/ford-mustang-mach-e-first-drive-electric-cuv/",
+      "vehicle_slug": "ford-mustang-s550",
+      "outlet": "electrek",
+      "title": "Ford Mustang Mach-E first drive: a complete electric CUV experience",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\n    \"smooth ride\",\n    \"enjoyable driving experience\",\n    \"strong regenerative braking\"\n  ],\n  \"comfort_mentions\": [\n    \"spacious interior\",\n    \"comfortable seating\"\n  ],\n  \"value_mentions\": [],\n  \"key_strengths\": [\n    \"complete electric CUV experience\",\n    \"smooth one-pedal driving\",\n    \"aggressive exterior design\"\n  ],\n  \"key_weaknesses\": [\n    \"user interface could be more intuitive\",\n    \"not as efficient as Tesla\",\n    \"smaller interior space\"\n  ],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    },
+    {
+      "url": "https://electrek.co/2020/12/29/macwheel-wrangler-600-e-bike-review-good-electric-mountain-bike-cheap/",
+      "vehicle_slug": "jeep-wrangler-jl",
+      "outlet": "electrek",
+      "title": "Macwheel Wrangler 600 e-bike review: Can you get a good electric mountain bike for $850?",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 11294, Requested 1667. Please try again in 4.805s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2021/01/06/the-only-republican-who-won-in-georgias-latest-election-is-a-huge-solar-supporter/",
+      "vehicle_slug": "lexus-is-xe30-facelift",
+      "outlet": "electrek",
+      "title": "The only Republican who won in Georgia’s latest election is a huge solar supporter",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30-facelift"
+    },
+    {
+      "url": "https://electrek.co/2016/10/06/the-electrek-review-the-kia-soul-ev-shows-how-easy-it-is-to-do-electric/",
+      "vehicle_slug": "kia-soul-2014",
+      "outlet": "electrek",
+      "title": "The Electrek Review: The Kia Soul EV shows how easy it is to do electric",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 10780, Requested 2238. Please try again in 5.09s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2021/02/02/porsche-is-3d-printing-electric-drive-housings-that-are-lighter-and-stronger-than-conventional-ones/",
+      "vehicle_slug": "lexus-is-xe30-facelift",
+      "outlet": "electrek",
+      "title": "Porsche is 3D printing electric drive housings that are lighter and stronger than conventional ones",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30-facelift"
+    },
+    {
+      "url": "https://electrek.co/2021/02/05/the-electrek-review-the-mach-e-is-fords-most-important-mustang-in-56-years/",
+      "vehicle_slug": "ford-mustang-s550",
+      "outlet": "electrek",
+      "title": "The Electrek Review: The Mach-E is Ford’s most important Mustang in 56 years",
+      "extraction_status": "api_error",
+      "status": "api_error",
+      "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kre52bkzf41tv3gy8cq6a3t4` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Used 10261, Requested 2190. Please try again in 2.255s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "url": "https://electrek.co/2021/02/18/hps-domestique-is-the-lightest-weight-electric-bicycle-money-can-buy/",
+      "vehicle_slug": "lexus-is-xe30-facelift",
+      "outlet": "electrek",
+      "title": "This is the lightest-weight electric bicycle that money can buy",
+      "extraction_status": "skipped",
+      "status": "skipped",
+      "reason": "Title does not mention expected vehicle make/model",
+      "expected_vehicle": "lexus-is-xe30-facelift"
+    },
+    {
+      "url": "https://electrek.co/2021/02/23/porsche-taycan-cross-turismo-test-program/",
+      "vehicle_slug": "porsche-taycan-2020",
+      "outlet": "electrek",
+      "title": "Porsche gives glimpse into Taycan Cross Turismo test program ahead of launch",
+      "extraction_status": "parse_error",
+      "status": "parse_error",
+      "raw_response": "```\n{\n  \"overall_sentiment\": \"positive\",\n  \"sentiment_score\": 0.8,\n  \"reliability_mentions\": [],\n  \"performance_mentions\": [\"high performance on the race track\", \"off-road capabilities\"],\n  \"comfort_mentions\": [\"more room in the back\"],\n  \"value_mentions\": [],\n  \"key_strengths\": [\"sportiness\", \"off-road capabilities\", \"practicality\"],\n  \"key_weaknesses\": [],\n  \"recommendation\": \"yes\",\n  \"rating_if_available\": null\n}",
+      "error": "Unexpected token ` in JSON at position 0"
+    }
+  ]
+}

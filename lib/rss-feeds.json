@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Car and Driver",
+    "tier": 1,
+    "url": "https://www.caranddriver.com/rss/all.xml/",
+    "working": false,
+    "format": "Unknown",
+    "notes": "WebFetch blocked - same issue as review scraping. May need different approach."
+  },
+  {
+    "name": "Motor Trend",
+    "tier": 1,
+    "url": "https://www.motortrend.com/feed/",
+    "working": false,
+    "format": "Unknown",
+    "notes": "WebFetch blocked - same blocking as review scraping."
+  },
+  {
+    "name": "Road & Track",
+    "tier": 1,
+    "url": "https://www.roadandtrack.com/rss/all.xml/",
+    "working": false,
+    "format": "Unknown",
+    "notes": "WebFetch blocked - consistent with other Hearst publications."
+  },
+  {
+    "name": "Jalopnik",
+    "tier": 2,
+    "url": "https://jalopnik.com/rss",
+    "working": true,
+    "format": "RSS 2.0",
+    "notes": "✅ Working. 20 recent entries. Includes extended modules (content, Dublin Core, Atom, media RSS). Mix of reviews and news."
+  },
+  {
+    "name": "The Drive",
+    "tier": 2,
+    "url": "https://www.thedrive.com/feed",
+    "working": true,
+    "format": "RSS 2.0",
+    "notes": "✅ Working. 6 recent articles. Hourly updates. Clean feed with proper metadata. Good mix of reviews and features."
+  },
+  {
+    "name": "Autoblog",
+    "tier": 2,
+    "url": "https://www.autoblog.com/rss.xml",
+    "working": false,
+    "format": "Unknown",
+    "notes": "HTTP 403 Forbidden - blocked by site."
+  },
+  {
+    "name": "Autocar",
+    "tier": 2,
+    "url": "https://www.autocar.co.uk/rss",
+    "working": true,
+    "format": "RSS 2.0",
+    "notes": "✅ Working. 12 recent items. UK publication. Mix of reviews, news, and opinion. Includes 'paid content' flag on items."
+  },
+  {
+    "name": "Auto Express",
+    "tier": 2,
+    "url": "https://www.autoexpress.co.uk/car-reviews/feed",
+    "working": true,
+    "format": "RSS 2.0",
+    "notes": "✅ Working. 50 recent reviews. Reviews-specific feed (also has /feed/all for sitewide). Clean structure with media thumbnails."
+  },
+  {
+    "name": "CarExpert",
+    "tier": 2,
+    "url": "https://www.carexpert.com.au/feed",
+    "working": true,
+    "format": "RSS 2.0",
+    "notes": "✅ Working. 10 recent items. Australian publication. Clean feed with reviews, news, and awards coverage."
+  },
+  {
+    "name": "What Car?",
+    "tier": 2,
+    "url": "https://www.whatcar.com/rss",
+    "working": true,
+    "format": "RSS 2.0",
+    "notes": "✅ Working. Mix of news, new car reviews, used car reviews, and deals. UK publication. Clean RSS 2.0 with CDATA sections and featured images."
+  }
+]

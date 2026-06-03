@@ -1,0 +1,134 @@
+[
+  {
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Camry",
+      "yearStart": 2018,
+      "yearEnd": 2022,
+      "engine": "2.5L 4-cyl",
+      "categories": ["sedan"],
+      "typicalUsedPriceUsd": 18000,
+      "slug": "toyota-camry-2018"
+    },
+    "issues": [
+      {
+        "component": "Transmission",
+        "title": "Delayed shifting in cold weather",
+        "description": "Some owners report delayed or harsh shifting when transmission is cold, typically resolves after warmup.",
+        "severity": 1,
+        "mileageOnsetLow": 40000,
+        "mileageOnsetHigh": 80000,
+        "repairCostLowUsd": 200,
+        "repairCostHighUsd": 1500,
+        "sourceType": "forum",
+        "sourceUrl": "https://example.com/forum",
+        "confidence": 3
+      }
+    ]
+  },
+  {
+    "vehicle": {
+      "make": "Honda",
+      "model": "Civic",
+      "yearStart": 2016,
+      "yearEnd": 2020,
+      "engine": "1.5L Turbo",
+      "categories": ["sedan"],
+      "typicalUsedPriceUsd": 16000,
+      "slug": "honda-civic-2016"
+    },
+    "issues": [
+      {
+        "component": "Engine",
+        "title": "Oil dilution with fuel in cold climates",
+        "description": "Turbo engines may experience fuel dilution in oil during short trips in cold weather. Honda issued TSB and extended warranty.",
+        "severity": 2,
+        "mileageOnsetLow": 20000,
+        "mileageOnsetHigh": 50000,
+        "repairCostLowUsd": 0,
+        "repairCostHighUsd": 500,
+        "sourceType": "tsb",
+        "sourceUrl": "https://example.com/tsb",
+        "confidence": 5
+      }
+    ]
+  },
+  {
+    "vehicle": {
+      "make": "Ford",
+      "model": "F-150",
+      "yearStart": 2015,
+      "yearEnd": 2019,
+      "engine": "3.5L EcoBoost V6",
+      "categories": ["truck"],
+      "typicalUsedPriceUsd": 28000,
+      "slug": "ford-f150-2015"
+    },
+    "issues": [
+      {
+        "component": "Engine",
+        "title": "Timing chain tensioner failure",
+        "description": "EcoBoost engines may experience cam phaser and timing chain issues causing rattling noise on cold start. Can lead to catastrophic engine failure if ignored.",
+        "severity": 3,
+        "mileageOnsetLow": 80000,
+        "mileageOnsetHigh": 120000,
+        "repairCostLowUsd": 2000,
+        "repairCostHighUsd": 5000,
+        "sourceType": "manual",
+        "confidence": 4
+      }
+    ]
+  },
+  {
+    "vehicle": {
+      "make": "Mazda",
+      "model": "CX-5",
+      "yearStart": 2017,
+      "yearEnd": 2021,
+      "engine": "2.5L 4-cyl",
+      "categories": ["suv"],
+      "typicalUsedPriceUsd": 20000,
+      "slug": "mazda-cx5-2017"
+    },
+    "issues": [
+      {
+        "component": "Infotainment",
+        "title": "Touchscreen freezing or unresponsive",
+        "description": "Some units experience intermittent touchscreen failures. Software updates available from dealer.",
+        "severity": 1,
+        "mileageOnsetLow": 10000,
+        "mileageOnsetHigh": 60000,
+        "repairCostLowUsd": 0,
+        "repairCostHighUsd": 1200,
+        "sourceType": "forum",
+        "confidence": 3
+      }
+    ]
+  },
+  {
+    "vehicle": {
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "yearStart": 2014,
+      "yearEnd": 2018,
+      "engine": "5.3L V8",
+      "categories": ["truck"],
+      "typicalUsedPriceUsd": 26000,
+      "slug": "chevrolet-silverado-2014"
+    },
+    "issues": [
+      {
+        "component": "Transmission",
+        "title": "8-speed automatic shuddering",
+        "description": "Widespread reports of transmission shudder during light acceleration. GM issued multiple TSBs. May require torque converter or full transmission replacement.",
+        "severity": 3,
+        "mileageOnsetLow": 30000,
+        "mileageOnsetHigh": 70000,
+        "repairCostLowUsd": 1500,
+        "repairCostHighUsd": 6000,
+        "sourceType": "tsb",
+        "confidence": 5
+      }
+    ]
+  }
+]

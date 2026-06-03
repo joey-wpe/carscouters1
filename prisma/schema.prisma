@@ -1,0 +1,81 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model Vehicle {
+  id                   String        @id @default(cuid())
+  make                 String
+  model                String
+  yearStart            Int           @map("year_start")
+  yearEnd              Int           @map("year_end")
+  engine               String?
+  categories           Json          // JSON array (native Postgres JSON type)
+  typicalUsedPriceUsd  Int?          @map("typical_used_price_usd")
+  slug                 String        @unique
+  imageUrl             String?       @map("image_url")
+  maintOilChangesUsd   Int?          @map("maint_oil_changes_usd")
+  maintTiresUsd        Int?          @map("maint_tires_usd")
+  maintBrakesUsd       Int?          @map("maint_brakes_usd")
+  maintFiltersUsd      Int?          @map("maint_filters_usd")
+  maintOtherUsd        Int?          @map("maint_other_usd")
+  maintTotalUsd        Int?          @map("maint_total_usd")
+  nhtsaComplaintCount  Int?          @map("nhtsa_complaint_count")
+  nhtsaComplaintUrl    String?       @map("nhtsa_complaint_url")
+  criticReview1Url     String?       @map("critic_review_1_url")
+  criticReview1Source  String?       @map("critic_review_1_source")
+  criticReview2Url     String?       @map("critic_review_2_url")
+  criticReview2Source  String?       @map("critic_review_2_source")
+  criticReview3Url     String?       @map("critic_review_3_url")
+  criticReview3Source  String?       @map("critic_review_3_source")
+  createdAt            DateTime      @default(now()) @map("created_at")
+
+  issues               Issue[]
+  scoreCache           ScoreCache[]
+
+  @@map("vehicles")
+}
+
+model Issue {
+  id                  String   @id @default(cuid())
+  vehicleId           String   @map("vehicle_id")
+  component           String
+  title               String
+  description         String
+  severity            Int      // 1=low, 2=moderate, 3=high, 4=severe, 5=extreme
+  mileageOnsetLow     Int?     @map("mileage_onset_low")
+  mileageOnsetHigh    Int?     @map("mileage_onset_high")
+  repairCostLowUsd    Int?     @map("repair_cost_low_usd")
+  repairCostHighUsd   Int?     @map("repair_cost_high_usd")
+  sourceType          String   @map("source_type") // nhtsa | forum | tsb | manual
+  sourceUrl           String?  @map("source_url")
+  confidence          Int      // 1-5
+  createdAt           DateTime @default(now()) @map("created_at")
+
+  vehicle             Vehicle  @relation(fields: [vehicleId], references: [id], onDelete: Cascade)
+
+  @@index([vehicleId])
+  @@map("issues")
+}
+
+model ScoreCache {
+  id               String   @id @default(cuid())
+  vehicleId        String   @map("vehicle_id")
+  mileageBucket    String   @map("mileage_bucket") // e.g. "50k-75k"
+  score            Int      // 0-100
+  grade            String   // A-F
+  est5yrCostLow    Int      @map("est_5yr_cost_low")
+  est5yrCostHigh   Int      @map("est_5yr_cost_high")
+  computedAt       DateTime @default(now()) @map("computed_at")
+
+  vehicle          Vehicle  @relation(fields: [vehicleId], references: [id], onDelete: Cascade)
+
+  @@unique([vehicleId, mileageBucket])
+  @@index([vehicleId])
+  @@map("score_cache")
+}

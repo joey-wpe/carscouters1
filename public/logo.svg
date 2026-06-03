@@ -1,0 +1,42 @@
+<svg viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield outline -->
+  <path d="M100 10 L180 40 L180 140 Q180 200 100 230 Q20 200 20 140 L20 40 Z" fill="#F59E0B" stroke="#000" stroke-width="6"/>
+
+  <!-- Inner shield -->
+  <path d="M100 25 L165 50 L165 135 Q165 185 100 210 Q35 185 35 135 L35 50 Z" fill="#FEF3C7" stroke="#000" stroke-width="4"/>
+
+  <!-- Center circle -->
+  <circle cx="100" cy="120" r="50" fill="#FFFFFF" stroke="#000" stroke-width="3"/>
+
+  <!-- Car silhouette (simplified SUV) -->
+  <g transform="translate(100, 120)">
+    <!-- Body -->
+    <rect x="-25" y="-10" width="50" height="18" rx="2" fill="#000"/>
+    <!-- Roof -->
+    <path d="M -18 -10 L -10 -18 L 10 -18 L 18 -10 Z" fill="#000"/>
+    <!-- Windows -->
+    <rect x="-16" y="-16" width="12" height="6" fill="#FEF3C7"/>
+    <rect x="4" y="-16" width="12" height="6" fill="#FEF3C7"/>
+    <!-- Wheels -->
+    <circle cx="-15" cy="10" r="6" fill="#000"/>
+    <circle cx="15" cy="10" r="6" fill="#000"/>
+    <circle cx="-15" cy="10" r="3" fill="#666"/>
+    <circle cx="15" cy="10" r="3" fill="#666"/>
+  </g>
+
+  <!-- Top curved text: CAR SCOUTERS -->
+  <path id="topCurve" d="M 50 80 A 60 60 0 0 1 150 80" fill="none"/>
+  <text font-family="Cabinet Grotesk, Arial Black, sans-serif" font-size="18" font-weight="800" fill="#000" letter-spacing="2">
+    <textPath href="#topCurve" startOffset="50%" text-anchor="middle">
+      CAR SCOUTERS
+    </textPath>
+  </text>
+
+  <!-- Bottom curved text: RESEARCH & RELIABILITY -->
+  <path id="bottomCurve" d="M 50 165 A 60 60 0 0 0 150 165" fill="none"/>
+  <text font-family="Cabinet Grotesk, Arial, sans-serif" font-size="11" font-weight="700" fill="#000" letter-spacing="1">
+    <textPath href="#bottomCurve" startOffset="50%" text-anchor="middle">
+      RESEARCH &amp; RELIABILITY
+    </textPath>
+  </text>
+</svg>

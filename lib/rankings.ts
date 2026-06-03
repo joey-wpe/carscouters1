@@ -96,7 +96,10 @@ export async function getRankedVehicles(
     // Use deduplicated issues for scoring
     const vehicleIssues = uniqueIssues
 
-    const categories = JSON.parse(vehicle.categories) as string[]
+    // Categories is now native JSON type from PostgreSQL
+    const categories = Array.isArray(vehicle.categories)
+      ? vehicle.categories as string[]
+      : JSON.parse(vehicle.categories as string) as string[]
 
     // Apply category filter
     if (category !== 'all' && !categories.includes(category)) {
